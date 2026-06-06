@@ -1,0 +1,14 @@
+{
+    "templateId": null,
+    "templateName": "Test workout from assistant",
+    "startedAt": "2026-06-03T12:00:00Z",
+    "sets": [
+        {
+            "exerciseId": 1,
+            "setNumber": 1,
+            "weightKg": 50,
+            "repsDone": 8,
+            "isCompleted": false
+        }
+    ]
+}
